@@ -143,3 +143,6 @@ curl https://your-backend-url.railway.app/api/sensor-data
 - `npm start` komutunun çalıştığından emin olun
 - Logları kontrol edin (Railway/Render/Heroku dashboard'da)
 
+
+
+
